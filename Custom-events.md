@@ -15,3 +15,8 @@ In addition to providing access to the custom data found in `info.dat`, `CustomJ
     // ...
 
 The bad news: currently there exists no standardized facility for subscribing to these events, nor indeed any system to broadcast them. However, they're available on `CustomBeatmapData`s for your plugin to process, if you wish to do this manually. A plugin dedicated to this task is also in the works.
+
+A `CustomEventData` object has three fields.
+* `time` functions identically to the `time` field on notes/obstacles/lighting events.
+* `type`, unlike in lighting events, is a string; use it to specify what sort of event this is. Event types are de-facto defined/standardized by the first plugin to make use of them.
+* `data` is a `Tree` (custom data object) as discussed elsewhere in this wiki.
