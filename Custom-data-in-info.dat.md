@@ -45,5 +45,5 @@ Custom data can also be placed on entire levels (songs) and on individual diffic
                         }
                     }
     // ...
-This data can be accessed by casting a `BeatmapData` to `CustomJSONData.CustomBeatmap.CustomBeatmapData`. The first "_customData" section (the one for the whole level) is provided as `levelCustomData`, and the second (the one for the Easy difficulty) is provided as `customData`.    
+This data can be accessed by casting a `BeatmapData` to `CustomJSONData.CustomBeatmap.CustomBeatmapData`. The first "_customData" section (the one for the whole level) is provided as `levelCustomData`, and the second (the one for the Easy difficulty) is provided as `beatmapCustomData`.    
 The per-level custom data section is also available from a `StandardLevelInfoSaveData` by casting to `CustomJSONData.CustomLevelInfo.CustomLevelInfoSaveData` and accessing the `customData` property, or from an `IPreviewBeatmapLevel` using the extension method `CustomJSONData.Extensions.getLevelCustomData`.
