@@ -10,7 +10,7 @@ In addition to providing access to the custom data found in `info.dat`, `CustomJ
 	            "message":"Hello from a custom event!"
 	        }
 	    }
-	]
+	],
     "_events":[
     // ...
 
