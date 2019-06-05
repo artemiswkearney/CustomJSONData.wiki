@@ -14,7 +14,7 @@ In addition to providing access to the custom data found in `info.dat`, `CustomJ
     "_events":[
     // ...
 
-The bad news: currently there exists no standardized facility for subscribing to these events, nor indeed any system to broadcast them. However, they're available on `CustomBeatmapData`s for your plugin to process, if you wish to do this manually. A plugin dedicated to this task is also in the works.
+CustomJSONData itself includes no facility for broadcasting custom events. However, [SimpleCustomEvents](https://github.com/artemiswkearney/SimpleCustomEvents) has been created for this purpose. (The repository name is "SimpleCustomEvents" because a more fully-featured CustomEvents plugin is in the works. An attempt will be made to preserve backwards compatibility, but no promises.) There's nothing to stop you processing them yourself, but if all you want is to subscribe to custom events, you probably shouldn't bother.
 
 A `CustomEventData` object has three fields.
 * `time` functions identically to the `time` field on notes/obstacles/lighting events.
